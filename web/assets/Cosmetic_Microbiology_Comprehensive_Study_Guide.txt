@@ -1,0 +1,851 @@
+Cosmetic Microbiology: A Practical
+Approach - Comprehensive Study Guide
+Chapter 2: Preservatives and Preservation
+1. Introduction to Cosmetic Preservation
+● Preservation in cosmetics is extremely complex due to non-sterile manufacturing
+conditions.
+● Preservation is challenged by consumer misuse and highly varied use conditions.
+● Cosmetics come in diverse product forms (creams, lotions, sprays, powders) which
+complicates preservation strategies.
+● Definition: Cosmetics are articles applied to the body for cleansing, beautifying, or
+altering appearance (as defined by the FD&C Act, 1936).
+● Key challenge: Microbial contamination represents the greatest safety risk in the
+cosmetic industry.
+2. Scope of Preservation & Microbial Targets
+● Primary concerns: Ingredient safety (such as color additives) and Microbiological
+adulteration (which is the leading cause of cosmetic product recalls).
+● At-risk populations:
+○ Immunocompromised individuals (constituting ~25% of the US population).
+○ The elderly, infants, the chronically ill, and pregnant women.
+● High-risk incidents: Contaminated products (like mascara and shampoo) can cause
+severe eye infections, sepsis, and even fatalities.
+● Sources of Contaminants:
+○ Manufacturing sources: Water, raw materials, and manufacturing equipment.
+○ Consumer sources: Human skin, oral flora, and environmental exposure during use.
+3. Rationale for Preservative Use
+Goals of Preservative Use
+1. Maintain Product Aesthetics and Function
+● Prevent spoilage
+● Prevent odor formation
+● Prevent discoloration
+● Prevent emulsion breakdown
+2. Ensure Human Safety
+● Prevent infections, especially specifically in immunocompromised users
+3. Meet Regulatory Standards
+● FDA limits: ≤ 500 CFU/g for eye products
+● FDA limits: ≤ 1000 CFU/g for all other cosmetic products
+● Strictly avoid "objectionable microorganisms" (e.g., Staphylococcus aureus,
+Pseudomonas aeruginosa)
+4. Chemical Preservatives – Overview
+● History: 20th-century introduction of phenolics, organic acids, formaldehyde, and
+parabens.
+● Key drivers of change in preservatives:
+○ Post-war contamination outbreaks.
+○ Safety concerns including sensitization and toxicity.
+○ Consumer demand for "natural" or "preservative-free" products.
+● Modern preservatives must carefully balance efficacy, safety, and consumer acceptance.
+5. Commonly Used Cosmetic Preservatives (Table of Characteristics)
+Preservative Class Specific Examples Mechanism /
+Characteristics
+Limitations /
+Constraints
+Parabens Methyl paraben,
+Ethyl paraben,
+Propyl paraben,
+Butyl paraben
+Esters of
+para-hydroxybenzoi
+c acid. Highly
+effective against
+Gram-positive
+bacteria and fungi.
+Often used with
+formaldehyde
+releasers or
+phenoxyethanol.
+pH sensitive
+(optimal at 3-8).
+Limited efficacy
+against
+Gram-negative
+bacteria.
+Formaldehyde-Rel
+easing
+Preservatives
+Imidazolidinyl urea,
+DMDM hydantoin,
+Diazolidinyl urea
+Release low-level
+formaldehyde.
+Provide
+broad-spectrum
+coverage
+(especially highly
+effective against
+Gram-negative
+Heat sensitive.
+Incompatible with
+certain cosmetic
+ingredients (e.g.,
+DHA).
+Preservative Class Specific Examples Mechanism /
+Characteristics
+Limitations /
+Constraints
+bacteria).
+Isothiazolinones Methylchloroisothia
+zolinone (MCIT),
+Methylisothiazolinon
+e (MIT)
+MCIT is strictly for
+rinse-off products
+only.
+Unstable at alkaline
+pH. Incompatible
+with reducing
+agents. MIT has
+severe sensitization
+concerns leading to
+restricted use.
+Organic Acids Benzoic acid,
+Sorbic acid,
+Dehydroacetic acid
+Mainly possess
+anti-fungal and
+Gram-positive
+activity. Often
+combined with other
+preservatives to
+gain Gram-negative
+coverage.
+Only effective at low
+pH (pH must be <
+pKa).
+Alcohols Phenoxyethanol,
+Benzyl alcohol,
+Ethanol
+Act as membrane
+disruptors. Highly
+effective against
+Gram-negative
+bacteria.
+Formulated in the
+Biodegradable at
+low levels.
+Preservative Class Specific Examples Mechanism /
+Characteristics
+Limitations /
+Constraints
+water phase.
+Glycols Caprylyl glycol,
+Pentylene glycol,
+Hexylene glycol
+Modulate water
+activity. Possess
+antibacterial
+properties. Used at
+1-5%
+concentrations with
+antifungal agents.
+Requires high
+concentration
+(1-5%).
+Chlorphenesin Chlorphenesin Antifungal agent.
+Used heavily in
+makeup and color
+cosmetics at ≤ 3000
+ppm.
+Not to be confused
+with the
+pharmaceutical
+drug chlorphenesin
+carbamate.
+Iodopropynyl
+Butyl Carbamate
+(IPBC)
+IPBC Antifungal agent.
+Combined with
+other preservatives.
+Has poor water
+solubility; requires
+solubilizers like
+glycols.
+6. Preservative Combinations
+● Broad-spectrum claims are rarely achieved with single preservatives.
+● Combination benefits:
+○ Multiple targets significantly reduce the risk of microbial resistance.
+○ Synergistic effects are achieved (e.g., combining a formaldehyde releaser +
+paraben + EDTA).
+○ Enables faster product development and regulatory clearance.
+7. Cosmetic Preservative Systems from Major Marketers (2020 Data)
+Product Category Preservative System Combinations
+Shampoo • MCIT / Na Benzoate / NaEDTA
+• Gluconolactone / Na Benzoate / NaEDTA
+• Phenoxyethanol / Na Benzoate / Benzyl
+alcohol
+• MCIT / DMDM Hydantoin / IPBC
+Conditioner • MCIT / Benzyl alcohol / NaEDTA
+• Phenoxyethanol / Chlorhexidine
+• MCIT / DMDM Hydantoin / NaEDTA
+• Benzyl alcohol / Phenoxyethanol
+Lotion • Benzyl alcohol
+• Na Anisate / Na Levinate / Benzyl alcohol /
+Caprylyl glycol
+• Phenoxyethanol / Hexylene glycol / DMDM
+Hydantoin
+• Methyl and Propyl parabens / IPBC /
+NaEDTA
+Product Category Preservative System Combinations
+• DMDM Hydantoin / Methyl parabens /
+IPBC / NaEDTA
+Cream • Benzyl alcohol / Phenoxyethanol
+• Benzyl alcohol / Methyl, Propyl, and Ethyl
+parabens / EDTA
+• Phenoxyethanol / Ethylhexyl glycerine /
+Anisic acid / Benzyl alcohol / EDTA
+• Phenoxyethanol / Caprylyl glycol /
+Chlorphenesin / EDTA
+Sunscreen • Diazolydinyl urea / Methyl and Propyl
+parabens
+• Phenoxyethanol / Caprylyl glycol / Methyl
+and Propyl Parabens
+• Phenoxyethanol / Methyl and Propyl
+parabens
+• Phenoxyethanol / Ethyl hexylene /
+NaEDTA
+Mascara • Phenoxyethanol / Phenylethyl alcohol /
+NaEDTA
+• Phenoxyethanol / Caprylyl glycol / Na
+Dehydroacetate / NaEDTA
+• Propyl paraben / Phenoxyethanol / Methyl,
+Product Category Preservative System Combinations
+Butyl, and Ethyl Parabens
+• Phenoxyethanol / Ethylhexyl glycerine
+Pressed powder • Phenoxyethanol / Ethylhexyl glycerine
+• Caprylyl glycol
+• Methyl paraben
+• Methyl and Propyl paraben / Na
+Dehydroacetate
+8. Preservative Adjuncts/Helpers & Hurdle Technology
+● Chelators:
+○ EDTA: Destabilizes biofilms and enhances preservative penetration.
+○ Phytic acid and Gluconolactone: Produce similar effects to EDTA.
+● pH & Water Activity (Aw):
+○ Low pH enhances the efficacy of organic acids.
+○ Reduced Water Activity (Aw) inhibits Gram-negative bacteria.
+● Formulation Factors:
+○ Water-in-oil emulsions natively resist contamination.
+○ Droplet size manipulation can physically improve preservation.
+● "Hurdle" Approach: Combines multiple mild barriers (such as pH, Aw, preservatives,
+and packaging) together for maximum efficacy.
+9. Packaging and Manufacturing as Preservation Tools
+● Packaging Role: Acts as a critical physical barrier against contamination.
+● Packaging Risks:
+○ Wide-mouth jars lead to hand and air exposure.
+○ Tap water ingress dilutes preservatives and introduces Pseudomonas.
+● Protective Packaging Designs: Pump dispensers, aerosol cans, tubes with one-way
+valves, and "preservative-free" packaging with air filtration systems.
+● Note: Packaging can reduce but never eliminate the absolute need for chemical
+preservation.
+● Manufacturing Risks: Unpreserved intermediates, residual water in tanks, and biofilm
+formation.
+● Manufacturing Mitigation Strategies:
+○ Strict control of pH, Aw, and temperature.
+○ Strategic order of ingredient addition.
+○ Tactical preservative addition (adding preservatives late in the manufacturing
+process).
+○ Strict adherence to GMPs: Cleaning, sanitization, hygienic equipment design, and
+personnel training.
+Chapter 3: Natural Preservatives
+1. Introduction and The Need for Cosmetic Preservation
+● Goal of preservation: Ensure microbial integrity throughout the entire product life cycle.
+Provide safety during manufacturing and consumer use. Resist the loss of stability and
+function.
+● Manufacturing reality: Environments are non-sterile. Transient, low-level contamination
+is always possible.
+● Consumer habits and practices (CHPs): Direct hand contact during application and
+storage in warm, humid environments (like bathrooms) promotes growth.
+● Tension between approaches:
+○ Consumers favor natural materials due to perceived trust, safety, and environmental
+responsibility.
+○ R&D microbiologists prefer synthetic materials because they are predictable, have
+proven efficacy, and exhibit known compatibility.
+2. Factors Impacting Strategy for Sustainable Preservation Systems
+Sustainable Preservation System Architecture
+Baseline Requirements (Non-Negotiable)
+● Safety
+● Regulatory Compliance
+● Efficacy
+Flexible Influencing Factors
+● Supply Chain reliability
+● Cost optimization
+● Product Compatibility
+● Stability over time
+● Marketing Strategy
+● Consumer Perception
+3. Drivers for Synthetic Preservation Chemistries
+Why Synthetic Preservatives Dominate over Natural
+1. Life Cycle Demands
+● Long life cycles require predictable preservative stability, product compatibility,
+and absolute efficacy.
+● Cosmetics require longer shelf life than foods (years vs. days/weeks).
+● No refrigeration is used during consumer use.
+● No obvious spoilage signals (like odor or visible growth in food) to warn the
+consumer.
+2. Vetting and Supply
+● Natural chemistries lack detailed technical and regulatory vetting, creating
+unknown application risks.
+● Global marketplace requires highly predictable preservative supply and stable
+pricing.
+3. Extrinsic and Intrinsic Limitations
+● Leveraging extrinsic factors (packaging, atmosphere, temperature) to maintain
+aesthetics/function is highly limited.
+● Leveraging intrinsic factors (pH, Aw, alcohol, salt) to maintain aesthetics/function
+is highly limited.
+4. Natural Preservative Regulation
+● US FDA Regulation:
+○ Under the Federal Food, Drug, and Cosmetic Act, cosmetic products and
+ingredients (except color additives) do not need FDA pre-market approval.
+○ There are no special rules specifically for preservatives; they are treated the same
+as other cosmetic ingredients.
+○ The FDA's role focuses on post-market monitoring via facility inspections, consumer
+reports, and Cosmetic Ingredient Reviews.
+● European Union Regulation:
+○ The EU is the most influential global regulator for cosmetic preservatives.
+○ Annex V, Regulation (EC) No 1223/2009 contains a strict list of allowable
+preservatives (>50). Only a small subset is practical for broad use.
+○ There is intense regulatory pressure on parabens, formaldehyde donors,
+isothiazolinones, and alcohols. Even when scientifically safe, negative public
+perception limits their use.
+5. Categories of Natural Preservatives
+● Botanical extracts (including terpenes and phenolics).
+● Organic acids (including benzoic, sorbic, citric, and salicylic).
+● Enzymes (including lactoperoxidase and glucose oxidase).
+● Antimicrobial peptides (including bacteriocins and nisin).
+6. Botanical Extracts: Deep Dive
+● Plants inherently produce antimicrobial compounds as survival defense mechanisms.
+Historically used in crude medicinal preparations and food preservation (spices).
+● Major Drivers of Antimicrobial Activity in Botanicals:
+○ Terpenes/Terpenoids: Primary constituents of essential oils. Modified terpenes
+(C5H8)n with alcohols, ketones, aldehydes. Examples: limonene, terpinen-4-ol,
+geraniol, menthol. Characteristics: colorless, highly characteristic odors, very low
+water solubility.
+○ Phenolics: Aromatic rings with hydroxy groups. Examples: thymol, cinnamic acid,
+eugenol.
+● Challenges with Botanical Extracts:
+○ Variability factors: Geographic origin, seasonal variation, species differences, and
+extraction method (solvent, supercritical fluid, steam distillation) lead to inconsistent
+preservative capacity.
+○ Unknown Factors: Mechanism of action (MOA) is often unknown. Impact of
+processing is unclear. Stability is difficult to establish. Release testing suitability is
+questionable.
+○ Formulation Effects: Negative effects on aesthetics (color, odor, texture).
+Compatibility issues. Supply chain sustainability issues. Higher cost and much
+higher use levels compared to synthetics.
+● Minimum Inhibitory Concentration (MIC) Variability: Varies massively based on
+analyst technique, microbial strain, culture preparation, media choice, and data
+interpretation. Example: Tea tree oil MIC for a single species varied 10- to 300-fold across
+different studies. Conclusion: Universal concentration guidance is impossible; requires
+thorough individual vetting.
+7. Specific Botanical Extracts Profiles
+Botanical Source Active
+Compounds /
+Characteristics
+Activity Profile Formulation
+Challenges
+Tea Tree Oil (TTO)
+(Melaleuca
+alternifolia leaves
+via steam
+distillation)
+>100 compounds.
+Primary active:
+Terpinen-4-ol
+(≥35%). ISO
+standard exists for
+14 components.
+Antibacterial and
+antifungal.
+Strong odor
+(turpentine-like).
+Poor miscibility in
+aqueous systems.
+Packaging
+compatibility issues.
+High use levels
+required (several %
+vs 0.1% for
+synthetics).
+Neem Oil Nimbidin, Primarily against Complex
+Botanical Source Active
+Compounds /
+Characteristics
+Activity Profile Formulation
+Challenges
+(Azadirachta indica
+fruit and seeds from
+India)
+azadirachtin,
+nimbinin. >100
+compounds
+depending on plant
+part.
+Gram-positive
+bacteria.
+composition.
+(Notable use:
+Chewing sticks for
+oral hygiene
+inhibiting
+Streptococcus
+mutans).
+Usnic Acid Lichen secondary
+metabolite.
+Active against
+Gram-positive
+bacteria and yeast.
+Potential biofilm
+disruptor.
+Specific formulation
+dependencies.
+8. Spices and Herbs Containing Antimicrobial Compounds
+Botanical Spices and Herbs (Activity derived from terpenes, phenolics, flavonoids)
+Almond Fennel Licorice Paprika
+Anise Garlic Mace Pepper
+Basil Ginger Marjoram Peppermint
+Botanical Spices and Herbs (Activity derived from terpenes, phenolics, flavonoids)
+Cardamom Horseradish Mustard Rosemary
+Cinnamon Lavender Onion Sage
+Clove Lemon Oregano Thyme
+Coriander Lime Orange Turmeric
+● Cautionary Note: Always verify source. For example, "Grapefruit seed extract"
+antimicrobial activity was traced to benzethonium chloride (a synthetic adulterant), not
+natural components.
+9. Organic Acids as Natural Preservatives
+● Mechanism: The undissociated form crosses the microbial cell membrane, acidifies the
+cytoplasm, leading to inhibitory or lethal effects.
+● Requirement: Most effective at a pH near their pKa value. Primary activity is Antifungal.
+Longer chains are more lipophilic but less soluble.
+Acid pKa Natural Source
+Benzoic 4.2 Cranberries, many plants
+Sorbic 4.8 Rowan tree berries
+Acid pKa Natural Source
+Citric 3.1, 4.8, 6.4 Citrus fruits
+Salicylic 3.0 Willow bark
+10. Enzymes and Antimicrobial Peptides
+● Lactoperoxidase/Glucose Oxidase System:
+○ Reaction: Glucose + oxygen (via glucose oxidase) + thiocyanate + iodide (via
+lactoperoxidase) → hypoiodite + hypothiocyanate (antimicrobial metabolites).
+○ Benefits: Both antibacterial and antifungal. Maintains activity for 18+ months.
+○ Challenges: All five components must work together optimally. Requires highly
+careful processing.
+● Antimicrobial Peptides - Bacteriocins:
+○ Definition: Peptides (2-8 kDa) produced as natural defense mechanisms by
+bacteria.
+○ Nisin: A 34-amino acid bacteriocin produced by Lactococcus lactis. Active against
+Gram-positive bacteria (vegetative and spore-forming). Can extend to
+Gram-negatives using chelators/hurdles. Holds GRAS status in US for foods.
+Advantages: Heat stable, soluble, no color or odor.
+Chapter 6: Preservative Resistance
+1. Introduction to Preservative Resistance
+● Definition: A state where a microorganism becomes largely unaffected by a
+preservative's antimicrobial activity. The preservative can no longer control survival and
+proliferation in the product formulation.
+● Historical context: Well-documented in the food/beverage industry (e.g.,
+Saccharomyces cerevisiae resistance to benzoic/sorbic acid).
+● Cosmetic industry context: Numerous reports of resistance to QACs, parabens,
+imidazolidinyl urea, MCIT/MIT, DMDM hydantoin, phenoxyethanol, etc.
+● Key Resistant Organisms: Resistance is typically and predominantly attributed to
+Gram-negative bacteria.
+2. Mechanisms of Preservative Resistance
+Mechanisms of Resistance
+1. Intrinsic Resistance
+● Presence of natively degrading enzymes.
+● Other inherent structural resistance factors.
+2. Acquired Resistance
+● Caused by exposure to sub-inhibitory or sub-lethal concentrations of the
+preservative.
+● Driven by genetic Mutation.
+● Alteration and Outer membrane changes.
+● Development and expression of Efflux pumps.
+● Note: Multiple mechanisms can coexist in a single organism (e.g., Burkholderia cepacia is
+resistant to benzalkonium chloride via both efflux pumps + biodegradation).
+3. Detailed Resistance Mechanisms by Category
+Mechanism Type Target
+Preservative
+Implicated
+Organism(s)
+Detailed Process /
+Notes
+Enzymatic
+Degradation
+Imidazolidinyl urea Pseudomonas
+strains
+Metabolizes
+imidazolidinyl urea
+→ formaldehyde →
+UV-absorbing
+lutidine derivative.
+Enzymatic
+Degradation
+DMDM hydantoin Pseudomonas
+aeruginosa
+Formaldehyde
+dehydrogenase
+converts
+formaldehyde →
+formic acid (which is
+ineffective as a
+preservative). This
+is NOT due to
+reduced
+permeation.
+Enzymatic
+Degradation
+Parabens Acinetobacter spp.,
+P. aeruginosa,
+Cladosporium
+resinae, B. cepacia,
+Enterobacter
+cloacae, E.
+Parabens normally
+alter membrane
+permeability and
+inhibit DNA/RNA
+synthesis. E.
+gergoviae uses
+Mechanism Type Target
+Preservative
+Implicated
+Organism(s)
+Detailed Process /
+Notes
+gergoviae, E. coli esterase hydrolysis,
+overexpression of
+25-kDa
+peroxiredoxin, and
+cysteine-based
+peroxidase for
+oxidative
+detoxification.
+Outer Membrane
+Changes
+Kathon CG
+(MCIT/MIT)
+Pseudomonas
+aeruginosa
+Exposure to
+increasing
+concentrations
+causes a resistance
+surge marked by
+the disappearance
+of a 35-kDa OMP
+(Protein T). Protein
+reappears when
+cultured without
+preservative.
+Outer Membrane
+Changes
+Benzalkonium
+Chloride
+Pseudomonas
+aeruginosa
+Changes in outer
+membrane proteins,
+cell surface charge,
+hydrophobicity, and
+Mechanism Type Target
+Preservative
+Implicated
+Organism(s)
+Detailed Process /
+Notes
+fatty acid content
+reduce uptake.
+26-kDa OMP (OprR
+protein) increases
+and correlates with
+resistance level.
+Outer Membrane
+Changes
+Triclosan Escherichia coli Overexpression of
+flagellin
+components
+decreases
+intracellular uptake
+of EDTA and
+sodium
+deoxycholate,
+indicating an outer
+membrane
+permeability barrier.
+Efflux Pumps
+(RND family)
+Parabens & Multiple E. coli, E.
+gergoviae,
+Burkholderia
+cepacia complex,
+Burkholderia lata
+Transport proteins
+extrude toxic
+substrates out of
+the cell. B. lata
+adapted to
+MCIT/MIT utilizes
+Mechanism Type Target
+Preservative
+Implicated
+Organism(s)
+Detailed Process /
+Notes
+efflux pumps
+confirmed by the
+inhibitor
+L-Phe-Arg-β-naphth
+ylamide.
+Efflux Pumps
+(RND family)
+Triclosan E. coli, P.
+aeruginosa
+In E. coli, Triclosan
+is a substrate of
+AcrABToIC
+multidrug efflux
+pump. In P.
+aeruginosa, intrinsic
+resistance occurs
+via constitutive
+expression of
+MexAB-OprM and
+MexCD-OprJ efflux
+pumps.
+Mutation Triclosan E. coli, S. aureus,
+Mycobacterium, P.
+aeruginosa
+Triclosan targets
+FabI in fatty acid
+synthesis.
+Mutations in FabI or
+InhA confer
+resistance. In P.
+Mechanism Type Target
+Preservative
+Implicated
+Organism(s)
+Detailed Process /
+Notes
+aeruginosa,
+exposure causes
+nfxB gene
+mutations, leading
+to hyperexpression
+of the MexCD-OprJ
+efflux pump.
+4. Confirming and Eliminating Preservative Resistance
+● Confirming Resistance:
+1. Analytical chemistry: Verify preservative components are present at correct
+levels. If absent/low, the system is compromised. If present, expect a resistance
+mechanism.
+2. MIC and MLC testing: Compare the contaminant isolate vs. the corresponding
+ATCC type strain. A 2-fold difference confirms preservative resistance.
+3. Microbial challenge test (USP AET): Inoculate uncontaminated product with
+contaminant and ATCC strain. If the contaminant survives (<1 log reduction) while
+the ATCC strain is reduced (≥3 log by day 7), the resistant strain is definitively
+confirmed.
+● Eliminating Resistant Isolates from Manufacturing:
+1. Microbial monitoring: Use swabs, contact plates, and rinse water to locate the
+resistant isolate in the facility.
+2. Residual removal: Ensure absolutely no product residuals remain (use TOC
+analysis or conductivity on final rinse). Ensure no residual water remains after
+cleaning.
+3. Thermal Sanitization: Sanitize equipment surfaces to destroy biofilms that protect
+resistant cells. Hot water is most effective: 60°C for 30 minutes OR 80°C for 10
+minutes. Heat successfully penetrates the extracellular matrix.
+4. Raw Material Control: Test all preserved raw ingredients specifically for resistant
+isolates.
+5. Preservative Resistance vs. Antibiotic Resistance
+● Multiple studies have failed to demonstrate any correlation or cross-resistance between
+preservative resistance and clinical antibiotic resistance.
+● Reasons for absence of cross-resistance:
+○ Different mechanisms of action: Antibiotics hit single targets (nucleic acid, cell
+wall). Preservatives hit multiple targets simultaneously (cell wall disruption, protein
+biosynthesis inhibition, multi-pathway inhibition).
+○ Vast Concentration differences: Preservatives are formulated at massive
+concentrations (10-40 g/kg in formulations) compared to antibiotics (e.g., 20-40
+mg/kg body weight for amoxicillin). The sheer concentration of preservatives makes
+overlapping resistance unlikely.
+Master Taxonomy & Microbiology Directory
+Comprehensive reference table of all microorganisms mentioned across Chapters 2, 3, and 6,
+organized to prevent confusion and aid memorization.
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+Staphylococcus aureus Gram-Positive Bacteria Target contaminant
+(objectionable). Pathogen
+causing infections.
+Associated with triclosan
+mutation (FabI).
+Pseudomonas aeruginosa Gram-Negative Bacteria Major objectionable target
+contaminant. Highly
+resistant organism.
+Mechanisms: Imidazolidinyl
+urea degradation, DMDM
+hydantoin degradation,
+Paraben resistance, Kathon
+CG (MCIT/MIT) resistance
+via OMP loss,
+Benzalkonium chloride
+resistance, Efflux pump
+expression (MexAB-OprM,
+MexCD-OprJ), Mutation
+(nfxB).
+Burkholderia cepacia Gram-Negative Bacteria Target contaminant. Key
+resistant organism.
+Resistant to benzalkonium
+chloride (efflux +
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+biodegradation). Paraben
+resistant. Efflux pump
+utilized for multiple
+preservatives.
+Enterobacter gergoviae Gram-Negative Bacteria Known cosmetic
+contaminant. Highly
+resistant. Paraben
+resistance via esterase
+hydrolysis, overexpression
+of 25-kDa peroxiredoxin,
+and cysteine-based
+peroxidase. Resistant to
+sodium benzoate (OMP
+changes). Utilizes efflux
+pumps.
+Escherichia coli Gram-Negative Bacteria Target contaminant.
+Paraben resistance.
+Triclosan resistance via
+flagellin overexpression
+(OMP changes) and
+AcrABToIC multidrug efflux
+pumps. Triclosan mutation
+(FabI).
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+Staphylococcus warneri Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Staphylococcus epidermidis Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Staphylococcus spp. Gram-Positive Bacteria General Gram-positive
+targets.
+Propionibacterium spp. Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Corynebacterium
+diphtheriae
+Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Corynebacterium spp. Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Clostridium tetani Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Clostridium perfringens Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+Bacillus anthracis Gram-Positive Bacteria Historic cosmetic
+contaminant.
+Bacillus spp. Gram-Positive Bacteria Listed as target cosmetic
+contaminant.
+Streptococcus spp. Gram-Positive Bacteria General Gram-positive
+targets.
+Streptococcus mutans Gram-Positive Bacteria Oral bacteria inhibited by
+Neem Oil chewing sticks.
+Lactococcus lactis Gram-Positive Bacteria Producer of Nisin (34-amino
+acid bacteriocin).
+Lactobacillus Gram-Positive Bacteria Source of natural
+bacteriocins.
+Listeria Gram-Positive Bacteria Source of natural
+bacteriocins.
+Pseudomonas fluorescens Gram-Negative Bacteria Identified as a key
+preservative-resistant
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+organism.
+Pseudomonas putida Gram-Negative Bacteria Identified as a key
+preservative-resistant
+organism.
+Pseudomonas corrugata Gram-Negative Bacteria Identified as a key
+preservative-resistant
+organism.
+Burkholderia pickettii Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Burkholderia lata Gram-Negative Bacteria Adapted to MCIT/MIT via
+major role of efflux pumps.
+Acinetobacter spp. Gram-Negative Bacteria Listed as target cosmetic
+contaminant. Resistant to
+Parabens.
+Klebsiella oxytoca Gram-Negative Bacteria Listed as target cosmetic
+contaminant. Source of
+bacteriocins.
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+Klebsiella pneumoniae Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Serratia marcescens Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Salmonella spp. Gram-Negative Bacteria Listed as target cosmetic
+contaminant. Source of
+bacteriocins.
+Raoultella planticola Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Achromobacter
+xylosoxidans
+Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Stenotrophomonas
+maltophilia
+Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Moraxella spp. Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Citrobacter freundii Gram-Negative Bacteria Listed as target cosmetic
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+contaminant.
+Aeromonas spp. Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Proteus spp. Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Rhizobium radiobacter Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Pantoea agglomerans Gram-Negative Bacteria Listed as target cosmetic
+contaminant.
+Alcaligenes faecalis Gram-Negative Bacteria Identified as a key
+preservative-resistant
+organism.
+Enterobacter cloacae Gram-Negative Bacteria Resistant to Parabens.
+Candida albicans Fungi (Yeast) Listed as target cosmetic
+fungal contaminant.
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+Candida lipolytica Fungi (Yeast) Listed as target cosmetic
+fungal contaminant.
+Saccharomyces cerevisiae Fungi (Yeast) Listed as target cosmetic
+fungal contaminant.
+Historically resistant to
+benzoic/sorbic acid in food.
+Aureobasidium pullulans Fungi Listed as target cosmetic
+fungal contaminant.
+Aspergillus fumigatus Fungi (Mold) Listed as target cosmetic
+fungal contaminant.
+Aspergillus niger Fungi (Mold) Listed as target cosmetic
+fungal contaminant.
+Scopulariopsis spp. Fungi Listed as target cosmetic
+fungal contaminant.
+Rhodotorula spp. Fungi (Yeast) Listed as target cosmetic
+fungal contaminant.
+Microorganism Name Classification Context / Significance in
+Cosmetic Microbiology
+Paecilomyces variotii Fungi Listed as target cosmetic
+fungal contaminant.
+Penicillium spp. Fungi (Mold) Listed as target cosmetic
+fungal contaminant.
+Cladosporium resinae Fungi Resistant to Parabens.

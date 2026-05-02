@@ -1,0 +1,525 @@
+Cosmetic Microbiology: Ultimate Mock Exam (100
+Questions)
+Based exclusively on Chapters 2, 3, and 6. Designed for A+ Preparation.
+Section 1: Chapter 2 - Preservatives and Preservation (Questions 1
+- 35)
+True or False
+1. The FDA limits microbial count to ≤1000 CFU/g for eye products.
+2. A. True
+3. B. False
+4. Microbiological adulteration is the leading cause of cosmetic product recalls.
+5. A. True
+6. B. False
+7. Parabens are highly effective against Gram-negative bacteria but weak against fungi.
+8. A. True
+9. B. False
+10. Formaldehyde-releasing preservatives are heat sensitive.
+11. A. True
+12. B. False
+13. Methylchloroisothiazolinone (MCIT) is approved for leave-on and rinse-off products.
+14. A. True
+15. B. False
+16. Organic acids are only effective at a low pH, typically below their pKa.
+17. A. True
+18. B. False
+19. Chlorphenesin used in cosmetics is the same compound as the pharmaceutical drug chlorphenesin
+carbamate.
+20. A. True
+21. B. False
+22. Broad-spectrum preservative claims are easily and frequently achieved with a single preservative.
+23. A. True
+24. B. False
+25. Water-in-oil emulsions natively resist contamination better than oil-in-water emulsions.
+26. A. True
+27. B. False
+28. Appropriate packaging designs can completely eliminate the need for chemical preservatives.
+29. A. True
+30. B. False
+Multiple Choice
+11. According to the FDA, what is the microbial limit for general cosmetics (non-eye products)?
+a. ≤ 100 CFU/g
+b. ≤ 500 CFU/g
+c. ≤ 1000 CFU/g
+d. ≤ 5000 CFU/g
+12. Which of the following populations is NOT explicitly mentioned as "at-risk" for cosmetic contamination?
+a. Immunocompromised individuals
+b. Pregnant women
+c. Healthy adult males
+d. Infants
+13. Which of the following is an "objectionable microorganism" that must be strictly avoided?
+a. Lactococcus lactis
+b. Saccharomyces cerevisiae
+c. Staphylococcus aureus
+d. Penicillium spp.
+14. Parabens are esters of which acid?
+a. Citric acid
+b. Para-hydroxybenzoic acid
+c. Salicylic acid
+d. Dehydroacetic acid
+15. What is the optimal pH range for Parabens to remain effective?
+a. 1-3
+b. 3-8
+c. 7-10
+d. 9-12
+16. Which of the following is a Formaldehyde-Releasing Preservative?
+a. Methyl paraben
+b. DMDM hydantoin
+c. Phenoxyethanol
+d. Caprylyl glycol
+17. Formaldehyde-releasers are particularly effective against which group of microorganisms?
+a. Gram-positive bacteria
+b. Gram-negative bacteria
+c. Fungi (Yeast)
+d. Fungi (Mold)
+18. Why is Methylisothiazolinone (MIT) use restricted?
+a. It is highly flammable
+b. It causes severe sensitization concerns
+c. It is ineffective against bacteria
+d. It evaporates too quickly
+19. Phenoxyethanol and Benzyl alcohol belong to which class of preservatives?
+a. Organic acids
+b. Isothiazolinones
+c. Alcohols
+d. Glycols
+20. What is the primary mechanism of action for alcoholic preservatives like Phenoxyethanol?
+a. DNA synthesis inhibition
+b. Membrane disruption
+c. Ribosome degradation
+d. Enzyme competitive inhibition
+21. Glycols (e.g., Caprylyl glycol) act as preservatives primarily by:
+a. Lowering the pH
+b. Releasing formaldehyde
+c. Modulating water activity
+d. Chelating metals
+22. At what concentration are glycols typically used in conjunction with antifungal agents?
+a. 0.01 - 0.1%
+b. 0.1 - 0.5%
+c. 1 - 5%
+d. 10 - 15%
+23. Iodopropynyl Butyl Carbamate (IPBC) is primarily a(n):
+a. Antibacterial agent
+b. Antifungal agent
+c. Antiviral agent
+d. Chelating agent
+24. What is a major formulation challenge when using IPBC?
+a. It is highly volatile
+b. It has poor water solubility
+c. It turns products green
+d. It requires a pH above 9
+25. EDTA is used as a preservative adjunct because it:
+a. Directly kills Gram-positive bacteria
+b. Destabilizes biofilms and enhances preservative penetration
+c. Lowers the water activity of the product
+d. Acts as a primary antifungal
+26. Which of the following acts similarly to EDTA as a chelator?
+a. Phytic acid
+b. Sorbic acid
+c. Salicylic acid
+d. Benzoic acid
+27. Reducing the Water Activity (Aw) of a formulation primarily inhibits:
+a. Gram-positive bacteria
+b. Gram-negative bacteria
+c. Fungi
+d. Viruses
+28. The "Hurdle" approach to preservation relies on:
+a. Using a single, highly toxic preservative
+b. Combining multiple mild barriers (pH, Aw, packaging)
+c. Only using natural botanical extracts
+d. Keeping the product refrigerated
+29. Which packaging type poses the greatest risk for microbial contamination?
+a. Pump dispensers
+b. Aerosol cans
+c. Tubes with one-way valves
+d. Wide-mouth jars
+30. Tap water ingress into a cosmetic product is most likely to introduce which specific bacteria?
+a. Staphylococcus aureus
+b. Pseudomonas
+c. Escherichia coli
+d. Clostridium tetani
+31. Which of the following is NOT a recommended manufacturing mitigation strategy?
+a. Adding preservatives early in the heating phase to ensure mixing
+b. Strict control of pH and temperature
+c. Tactical preservative addition (late in the process)
+d. Sanitization and hygienic equipment design
+32. According to the 2020 major marketers data, a common preservative system for shampoo includes MCIT,
+Na Benzoate, and:
+a. Parabens
+b. NaEDTA
+c. Chlorphenesin
+d. Salicylic acid
+33. Which Gram-negative bacteria is frequently cited as a target contaminant?
+a. Staphylococcus aureus
+b. Clostridium tetani
+c. Pseudomonas aeruginosa
+d. Propionibacterium spp.
+34. Which organism is classified as a fungus (mold)?
+a. Candida albicans
+b. Saccharomyces cerevisiae
+c. Aspergillus niger
+d. Rhodotorula spp.
+35. Which organism is classified as a Gram-positive bacteria?
+a. Burkholderia cepacia
+b. Escherichia coli
+c. Staphylococcus epidermidis
+d. Klebsiella oxytoca
+Section 2: Chapter 3 - Natural Preservatives (Questions 36 - 65)
+True or False
+36. The US FDA requires pre-market approval for all cosmetic preservatives.
+37. A. True
+38. B. False
+39. Cosmetic products generally require a shorter shelf life than food products.
+40. A. True
+41. B. False
+42. Annex V of Regulation (EC) No 1223/2009 lists allowable preservatives in the European Union.
+43. A. True
+44. B. False
+45. Terpenes are characterized by high water solubility.
+46. A. True
+47. B. False
+48. Grapefruit seed extract's historically reported antimicrobial activity was actually due to a synthetic
+adulterant.
+49. A. True
+50. B. False
+51. Organic acids must be in their dissociated form to cross the microbial cell membrane.
+52. A. True
+53. B. False
+54. Longer chain organic acids are more lipophilic but less soluble.
+55. A. True
+56. B. False
+57. Nisin is an antimicrobial peptide effective primarily against Gram-negative bacteria.
+58. A. True
+59. B. False
+60. Natural preservatives usually require higher use levels compared to synthetic preservatives.
+61. A. True
+62. B. False
+63. There is a universal Minimum Inhibitory Concentration (MIC) standard for botanical extracts.
+64. A. True
+65. B. False
+Multiple Choice
+46. Which of the following is considered a baseline, non-negotiable requirement for a sustainable
+preservation system?
+a. Consumer Perception
+b. Cost
+c. Regulatory Compliance
+d. Marketing Strategy
+47. Which factor is a major driver for the cosmetic industry's reliance on synthetic preservatives?
+a. They are more environmentally friendly
+b. They provide predictable stability and efficacy over long life cycles
+c. They require refrigeration
+d. They have complex, uncharacterized mechanisms of action
+48. Which of the following botanically-derived compounds belongs to the Phenolics category?
+a. Limonene
+b. Menthol
+c. Eugenol
+d. Geraniol
+49. What is the primary active compound in Tea Tree Oil (TTO) required to be at ≥35% by ISO standards?
+a. Azadirachtin
+b. Nimbidin
+c. Terpinen-4-ol
+d. Thymol
+50. What is a major formulation challenge specific to Tea Tree Oil?
+a. It is highly water soluble
+b. It has a strong turpentine-like odor
+c. It only works at a pH above 10
+d. It has no antifungal properties
+51. Neem oil is historically notable for its use in chewing sticks to inhibit which oral bacteria?
+a. Pseudomonas aeruginosa
+b. Streptococcus mutans
+c. Escherichia coli
+d. Lactococcus lactis
+52. Usnic acid is a secondary metabolite derived from:
+a. Citrus fruits
+b. Willow bark
+c. Lichen
+d. Rowan tree berries
+53. Which synthetic adulterant was found in commercial "grapefruit seed extract" causing its artificial
+antimicrobial activity?
+a. DMDM hydantoin
+b. Benzethonium chloride
+c. Phenoxyethanol
+d. Methyl paraben
+54. Which organic acid is naturally sourced from Willow bark?
+a. Benzoic acid
+b. Sorbic acid
+c. Citric acid
+d. Salicylic acid
+55. What is the pKa of Benzoic acid?
+a. 3.0
+b. 4.2
+c. 4.8
+d. 6.4
+56. The Lactoperoxidase/Glucose Oxidase system produces which two antimicrobial metabolites?
+a. Formaldehyde and formic acid
+b. Hypoiodite and hypothiocyanate
+c. Lactic acid and acetic acid
+d. Hydrogen peroxide and superoxide
+57. What is a major challenge of using the Lactoperoxidase/Glucose Oxidase system in cosmetics?
+a. It only lasts for 3 weeks
+b. It has no antifungal activity
+c. Five components must work together optimally
+d. It is highly toxic to human skin
+58. Nisin is a bacteriocin produced by which organism?
+a. Staphylococcus aureus
+b. Lactococcus lactis
+c. Pseudomonas aeruginosa
+d. Burkholderia cepacia
+59. Which of the following is an advantage of Nisin?
+a. It is heat stable and soluble
+b. It acts as a strong fragrance
+c. It intrinsically kills Gram-negative bacteria without helpers
+d. It is highly lipophilic
+60. When developing a botanical extract for preservation, what is a primary cause for Minimum Inhibitory
+Concentration (MIC) variability?
+a. The time of day the test is run
+b. The plastic color of the petri dish
+c. Analyst technique, media choice, and microbial strain
+d. The FDA inspector present
+Section 3: Chapter 6 - Preservative Resistance (Questions 66 - 100)
+True or False
+66. Preservative resistance in cosmetics is typically attributed to Gram-positive bacteria.
+67. A. True
+68. B. False
+69. Acquired resistance can occur from exposing bacteria to sub-inhibitory concentrations of a preservative.
+70. A. True
+71. B. False
+72. DMDM hydantoin resistance in P. aeruginosa occurs because the bacteria stops absorbing the
+preservative.
+73. A. True
+74. B. False
+75. Parabens generally function by altering membrane permeability and inhibiting DNA/RNA synthesis.
+76. A. True
+77. B. False
+78. A microorganism can possess multiple resistance mechanisms simultaneously.
+79. A. True
+80. B. False
+81. Efflux pumps transport toxic substrates from the external environment into the bacterial cytoplasm.
+82. A. True
+83. B. False
+84. Triclosan specifically targets the FabI enzyme in the fatty acid synthesis pathway.
+85. A. True
+86. B. False
+87. A 2-fold difference in MIC between a contaminant isolate and an ATCC strain confirms preservative
+resistance.
+88. A. True
+89. B. False
+90. Hot water sanitization at 60°C for 30 minutes is an effective way to eliminate resistant biofilms.
+91. A. True
+92. B. False
+93. Studies show a strong direct correlation and cross-resistance between cosmetic preservatives and
+clinical antibiotics.
+94. A. True
+95. B. False
+Multiple Choice
+76. Which of the following bacteria is NOT typically associated with preservative resistance?
+a. Enterobacter species
+b. Pseudomonas aeruginosa
+c. Staphylococcus epidermidis
+d. Burkholderia cepacia
+77. Pseudomonas strains resistant to Imidazolidinyl urea metabolize it into formaldehyde and then into a:
+a. Formic acid
+b. UV-absorbing lutidine derivative
+c. Hypothiocyanate
+d. Terpene
+78. In DMDM hydantoin resistance, formaldehyde dehydrogenase converts formaldehyde into what
+ineffective compound?
+a. Formic acid
+b. Benzoic acid
+c. Lactic acid
+d. Citric acid
+79. Enterobacter gergoviae utilizes which specific mechanism to resist parabens?
+a. Loss of Protein T
+b. Esterase hydrolysis
+c. Formaldehyde dehydrogenase
+d. Mutation of the InhA gene
+80. Enterobacter gergoviae uses a cysteine-based peroxidase for oxidative detoxification. Cysteine can
+neutralize which specific preservative?
+a. Benzyl alcohol
+b. MCIT
+c. Triclosan
+d. Sorbic acid
+81. Kathon CG (MCIT/MIT) resistance in P. aeruginosa is associated with the disappearance of which outer
+membrane protein?
+a. OprR protein
+b. AcrABToIC
+c. Protein T (35-kDa OMP)
+d. MexAB-OprM
+82. Resistance to Benzalkonium chloride in P. aeruginosa is correlated with an increase in which protein?
+a. Protein T
+b. OprR protein (26-kDa OMP)
+c. FabI
+d. Peroxiredoxin
+83. Triclosan-resistant E. coli shows an outer membrane permeability barrier due to the overexpression of:
+a. Flagellin components
+b. Esterase enzymes
+c. Cysteine
+d. Nisin
+84. Efflux pumps implicated in preservative resistance generally belong to which family?
+a. ABC transporters
+b. RND (resistance nodulation cell division) family
+c. MFS (major facilitator superfamily)
+d. SMR (small multidrug resistance)
+85. In E. coli, Triclosan is a substrate for which multidrug efflux pump?
+a. MexAB-OprM
+b. MexCD-OprJ
+c. AcrABToIC
+d. L-Phe-Arg-β-naphthylamide
+86. P. aeruginosa has intrinsic resistance to Triclosan via the constitutive expression of which efflux pump?
+a. MexAB-OprM
+b. AcrABToIC
+c. Protein T
+d. OprR
+87. Exposure to triclosan can cause mutations in the nfxB gene of P. aeruginosa, leading to the
+hyperexpression of which efflux pump?
+a. MexCD-OprJ
+b. AcrABToIC
+c. MexAB-OprM
+d. OprR
+88. During an investigation, if analytical chemistry reveals that the preservative components are completely
+absent, what is the most likely conclusion?
+a. The bacteria mutated the nfxB gene
+b. The preservative system was compromised (not a resistance mechanism)
+c. The bacteria overexpressed efflux pumps
+d. The bacteria altered its outer membrane
+89. In a Microbial Challenge Test (USP AET), a resistant strain is confirmed if the contaminant survives with
+what log reduction by day 7, while the ATCC strain is reduced by ≥3 log?
+a. < 1 log reduction
+b. 2 log reduction
+c. 3 log reduction
+d. 4 log reduction
+90. When eliminating resistant isolates from manufacturing, what is the best method to ensure no product
+residuals remain?
+a. Visual inspection
+b. Smell test
+c. TOC analysis or conductivity on final rinse
+d. Wiping with a dry cloth
+91. Which thermal sanitization parameter is highly effective at destroying biofilms protecting resistant cells?
+a. 40°C for 60 minutes
+b. 80°C for 10 minutes
+c. 100°C for 1 minute
+d. 50°C for 15 minutes
+92. Why is there no cross-resistance between cosmetic preservatives and antibiotics regarding their
+mechanism of action?
+a. Antibiotics have multiple targets; preservatives have a single target.
+b. Antibiotics have a single target; preservatives have multiple targets.
+c. Both target only the FabI pathway.
+d. Both target only DNA synthesis.
+93. Compare the typical concentrations used in formulations for Preservatives vs. Antibiotics:
+a. Preservatives: 10-40 g/kg | Antibiotics: 20-40 mg/kg
+b. Preservatives: 20-40 mg/kg | Antibiotics: 10-40 g/kg
+c. Preservatives: 1-5 mg/kg | Antibiotics: 1-5 mg/kg
+d. Preservatives: 100-200 g/kg | Antibiotics: 100-200 mg/kg
+94. Which organism utilizes an efflux pump mechanism confirmed by the inhibitor
+L-Phe-Arg-β-naphthylamide?
+a. Escherichia coli
+b. Staphylococcus aureus
+c. Burkholderia lata
+d. Lactococcus lactis
+95. Mycobacterium resistance to Triclosan is driven by mutations in which gene?
+a. nfxB
+b. InhA
+c. FabI
+d. AcrA
+Answer Key
+Chapter 2
+1. B (False - limits are <=500 for eyes)
+2. A (True)
+3. B (False - effective vs Gram+, weak vs Gram-)
+4. A (True)
+5. B (False - MCIT is rinse-off only)
+6. A (True)
+7. B (False - not to be confused with it)
+8. B (False - rarely achieved with single)
+9. A (True)
+10. B (False - reduces but doesn't eliminate)
+11. C (<=1000 CFU/g)
+12. C (Healthy adult males)
+13. C (Staphylococcus aureus)
+14. B (Para-hydroxybenzoic acid)
+15. B (3-8)
+16. B (DMDM hydantoin)
+17. B (Gram-negative bacteria)
+18. B (Sensitization concerns)
+19. C (Alcohols)
+20. B (Membrane disruption)
+21. C (Modulating water activity)
+22. C (1 - 5%)
+23. B (Antifungal agent)
+24. B (Poor water solubility)
+25. B (Destabilizes biofilms)
+26. A (Phytic acid)
+27. B (Gram-negative bacteria)
+28. B (Combining multiple mild barriers)
+29. D (Wide-mouth jars)
+30. B (Pseudomonas)
+31. A (Adding early is NOT recommended, add late)
+32. B (NaEDTA)
+33. C (Pseudomonas aeruginosa)
+34. C (Aspergillus niger)
+35. C (Staphylococcus epidermidis)
+Chapter 3
+36. B (False - FDA does not require pre-market)
+37. B (False - longer shelf life required)
+38. A (True)
+39. B (False - very low water solubility)
+40. A (True)
+41. B (False - must be undissociated)
+42. A (True)
+43. B (False - effective against Gram-positive)
+44. A (True)
+45. B (False - MIC variability is massive)
+46. C (Regulatory Compliance)
+47. B (Predictable stability)
+48. C (Eugenol)
+49. C (Terpinen-4-ol)
+50. B (Strong turpentine odor)
+51. B (Streptococcus mutans)
+52. C (Lichen)
+53. B (Benzethonium chloride)
+54. D (Salicylic acid)
+55. B (4.2)
+56. B (Hypoiodite & hypothiocyanate)
+57. C (Five components must work together)
+58. B (Lactococcus lactis)
+59. A (Heat stable and soluble)
+60. C (Analyst technique/strain)
+61. C (Terpenes)
+62. B (Menthol is a terpene)
+63. C (Benzoic, sorbic, citric)
+64. D (Vegetative and spore-forming)
+65. B (Spices and Herbs)
+Chapter 6
+66. B (False - Gram-negative)
+67. A (True)
+68. B (False - enzymatic degradation to formic acid)
+69. A (True)
+70. A (True)
+71. B (False - extrude toxic substrates out)
+72. A (True)
+73. A (True)
+74. A (True)
+75. B (False - no cross-resistance found)
+76. C (Staphylococcus epidermidis)
+77. B (UV-absorbing lutidine derivative)
+78. A (Formic acid)
+79. B (Esterase hydrolysis)
+80. B (MCIT)
+81. C (Protein T)
+82. B (OprR protein)
+83. A (Flagellin components)
+84. B (RND family)
+85. C (AcrABToIC)
+86. A (MexAB-OprM)
+87. A (MexCD-OprJ)
+88. B (System was compromised)
+89. A (< 1 log reduction)
+90. C (TOC analysis/conductivity)
+91. B (80C for 10 minutes)
+92. B (Antibiotics = single, Preservatives = multiple)
+93. A (Preservatives 10-40 g/kg)
+94. C (Burkholderia lata)
+95. B (InhA)
+96. A (Mutation)
+97. C (Outer membrane changes)
+98. D (Sanitize with hot water)
+99. B (Target specific pathway)
+100. A (Test preserved raw ingredients)

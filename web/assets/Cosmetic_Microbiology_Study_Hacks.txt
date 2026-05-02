@@ -1,0 +1,72 @@
+Cosmetic Microbiology: Ultimate Study Hacks &
+Shortcuts
+أدوات الحفظ السريع، الكلمات المفتاحية، وبطاقات االستذكار )للشباتر 2ل 3ب و 6)
+القسم األول: شفرات وأدوات الحفظ )Mnemonics(
+استخدم هذه االختصارات لتذكر القوائم الطويلة في االمتحان بسهولة:
+:)Organic Acids( العضوية األحماض .1
+تذكر كلمة )CBS( وهي نفس اسم القناة األمريكية الشهيرة:
+Citric acid )حمض الستريك( ●
+Benzoic acid )حمض البنزويك( ●
+Sorbic acid )حمض السوربيك( / Salicylic acid )حمض الساليسيليك( ●
+2. البكتيريا سلبية الغرام المقاومة للمواد الحافظة:
+"بيب":
+تذكر كلمة )PEB( أو
+Pseudomonas )الزائفة - نجمة المقاومة األولى( ●
+Enterobacter )خاصة E. gergoviae المقاومة للبارابين( ●
+● )B. cepacia خاصة( Burkholderia
+3. مكونات نظام اإلنزيمات )Lactoperoxidase(:
+تذكر الجملة: "أكسجين الجلوكوز يود أن يتحد مع الثيوسيانات"
+أكسجين + جلوكوز )Oxygen + Glucose( ●
+يود )Iodide( ●
+ثيوسيانات )Thiocyanate( ●
+الناتج: هايبو-يوديت + هايبو-ثيوسيانات ●
+القسم الثاني: جداول الكلمات المفتاحية )Keywords & Triggers(
+هذا الجدول مصمم لـ "صيد" اإلجابات في أسئلة الخيارات المتعددة )MCQs(. بمجرد أن ترى الكلمة المفتاحية في السؤال، اختر اإلجابة المقابلة فورا!
+فإن اإلجابة مباشرة هي )The Answer( إذا رأيت في السؤال )Keyword / Trigger(
+Protein T (35-kDa OMP) / Disappearance بكتيريا في Kathon CG (MCIT/MIT) resistance
+Pseudomonas aeruginosa
+)OprR protein (26-kDa بكتيريا في Benzalkonium chloride resistance
+Pseudomonas aeruginosa
+Esterase hydrolysis / Peroxiredoxin Enterobacter بكتيريا في Parabens resistance
+gergoviae
+Formaldehyde dehydrogenase Formic إلى يحوله( DMDM hydantoin resistance
+)acid
+FabI / InhA / Enoyl-ACP reductase )التريكلوسان ضد المقاومة طفرات( Triclosan
+)Terpinen-4-ol (≥35% )الشاي شجرة زيت( Tea Tree Oil
+فإن اإلجابة مباشرة هي )The Answer( إذا رأيت في السؤال )Keyword / Trigger(
+Nimbidin / Chewing sticks / Streptococcus
+mutans
+Neem Oil )زيت النيم(
+Nisin / 34-amino acid / GRAS Lactococcus lactis / Bacteriocins
+)الصفصاف لحاء( Willow bark Salicylic acid
+)األشنة( Lichen Usnic acid
+AcrABToIC / MexAB-OprM / RND family المواد تطرد التي التدفق مضخات( Efflux Pumps
+الحافظة(
+CFU/g 500 ≤ )العين منتجات( Eye products
+القسم الثالث: بطاقات االستذكار السريعة )Flashcards(
+غط العمود األيسر بيدك واختبر نفسك باألسئلة في العمود األيمن )مراجعة ليلة االمتحان(:
+الجواب السريع )A( السؤال )Q(
+ما هي الحرارة والمدة المثلى لتعقيم المعدات والقضاء على
+األغشية الحيوية )Biofilms( المقاومة؟
+60 درجة مئوية لمدة 30 دقيقة، أو 80 درجة مئوية لمدة
+10 دقائق.
+هل يوجد ارتباط )Cross-resistance( بين مقاومة
+المواد الحافظة ومقاومة المضادات الحيوية الطبية؟ ولماذا؟
+ال. ألن آليات العمل مختلفة تماما، والتركيز المستخدم للمواد
+الحافظة أعلى بكثير جدا من المضادات الحيوية.
+في فحص التحدي )Challenge test(، متى نؤكد أن
+الساللة مقاومة للمادة الحافظة؟
+إذا كان االنخفاض في الميكروب الملوث أقل من log (< 1
+1 log reduction( بحلول اليوم السابع.
+الجواب السريع )A( السؤال )Q(
+ما هي المشكلة األساسية في استخدام Iodopropynyl
+؟)Butyl Carbamate (IPBC
+ضعف ذوبانه في الماء )Poor water solubility(.
+ألنه يزعزع استقرار األغشية الحيوية )Destabilizes لماذا يتم دمج EDTA مع المواد الحافظة؟
+biofilms( ويزيد من اختراق المادة الحافظة.
+ما هو الحد األقصى لتركيز Chlorphenesin المسموح
+به في مستحضرات التجميل؟
+ال يتجاوز 3000 جزء في المليون )≥ppm 3000(.
+ما هي الفئة األساسية للبكتيريا التي تتميز بمقاومة عالية جدا
+للمواد الحافظة في مستحضرات التجميل؟
+البكتيريا سلبية الغرام )Gram-negative bacteria(.
